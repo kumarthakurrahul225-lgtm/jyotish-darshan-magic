@@ -11,7 +11,7 @@ const AboutSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <p className="text-primary/60 font-heading tracking-[0.3em] text-xs uppercase mb-2">About</p>
-          <h2 className="text-3xl md:text-4xl font-heading font-bold gold-shimmer mb-4">Pandit Narendra Kumar Sharma</h2>
+          <h2 className="text-3xl md:text-4xl font-heading font-bold gold-shimmer mb-4">Pandit Nitish Kumar</h2>
           <div className="w-24 h-0.5 gold-gradient-bg mx-auto mb-8" />
         </div>
 
