@@ -17,7 +17,7 @@ const AboutSection = () => {
 
         <div className="max-w-3xl mx-auto text-center mb-16">
           <p className="text-foreground/70 leading-relaxed text-lg mb-6">
-            With over 15 years of deep study in Vedic Astrology, Numerology, and Vastu Shastra, Pandit Narendra Kumar Sharma has guided thousands of individuals toward clarity, prosperity, and inner peace. Trained under renowned Jyotish scholars from Varanasi, he brings authentic traditional wisdom combined with a compassionate modern approach.
+            With over 15 years of deep study in Vedic Astrology, Numerology, and Vastu Shastra, Pandit Nitish Kumar has guided thousands of individuals toward clarity, prosperity, and inner peace. Trained under renowned Jyotish scholars from Varanasi, he brings authentic traditional wisdom combined with a compassionate modern approach.
           </p>
           <p className="text-foreground/50 leading-relaxed">
             Every consultation is a sacred conversation with the cosmos — revealing the hidden patterns of your destiny and empowering you to make aligned decisions in love, career, health, and spiritual growth.
