@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 const testimonials = [
-  { name: "Priya Sharma", city: "Mumbai", rating: 5, text: "His kundali reading was shockingly accurate. He predicted my promotion exactly 3 months before it happened. Truly blessed to have consulted him." }, He predicted my promotion exactly 3 months before it happened. Truly blessed to have consulted him." }, kundali reading was shockingly accurate. He predicted my promotion exactly 3 months before it happened. Truly blessed to have consulted him." },
+  { name: "Priya Sharma", city: "Mumbai", rating: 5, text: "His kundali reading was shockingly accurate. He predicted my promotion exactly 3 months before it happened. Truly blessed to have consulted him." },
   { name: "Rahul Verma", city: "Delhi", rating: 5, text: "I was skeptical at first, but his marriage compatibility analysis saved my family from a wrong alliance. The girl's kundali had serious manglik dosha he identified immediately." },
   { name: "Anita Gupta", city: "Bangalore", rating: 5, text: "His Vastu remedies transformed the energy of our home. My husband's business started flourishing within weeks of implementing the changes. Highly recommended!" },
   { name: "Vikram Singh", city: "Jaipur", rating: 4, text: "The career guidance session was eye-opening. He accurately described my strengths and suggested the perfect time to start my new venture. Absolutely worth it." },
