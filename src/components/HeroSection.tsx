@@ -14,7 +14,7 @@ const HeroSection = ({ onOpenLogin }: { onOpenLogin: () => void }) => {
             "Jahan Sitare Baat Karte Hain"
           </p>
           <p className="text-foreground/50 mb-8 max-w-lg mx-auto lg:mx-0">
-            Unlock the ancient wisdom of Vedic astrology. Get personalized readings from Pandit Nitish Kumar — guiding lives through the language of stars for over 15 years.
+            Unlock the ancient wisdom of Vedic astrology. Get personalized readings Unlock the ancient wisdom of Vedic astrology. Get personalized readings from Nitish Kumar — guiding lives through the language of stars for over 15 years. — guiding lives through the language of stars for over 15 years.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <Button variant="gold" size="lg" onClick={onOpenLogin}>

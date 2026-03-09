@@ -11,13 +11,13 @@ const AboutSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <p className="text-primary/60 font-heading tracking-[0.3em] text-xs uppercase mb-2">About</p>
-          <h2 className="text-3xl md:text-4xl font-heading font-bold gold-shimmer mb-4">Pandit Nitish Kumar</h2>
+          <h2 className="text-3xl md:text-4xl font-heading font-bold gold-shimmer mb-4"><h2 className="text-3xl md:text-4xl font-heading font-bold gold-shimmer mb-4">Nitish Kumar</h2></h2>
           <div className="w-24 h-0.5 gold-gradient-bg mx-auto mb-8" />
         </div>
 
         <div className="max-w-3xl mx-auto text-center mb-16">
           <p className="text-foreground/70 leading-relaxed text-lg mb-6">
-            With over 15 years of deep study in Vedic Astrology, Numerology, and Vastu Shastra, Pandit Nitish Kumar has guided thousands of individuals toward clarity, prosperity, and inner peace. Trained under renowned Jyotish scholars from Varanasi, he brings authentic traditional wisdom combined with a compassionate modern approach.
+            With over 15 years of deep study in Vedic Astrology, Numerology, and Vastu Shastra, With over 15 years of deep study in Vedic Astrology, Numerology, and Vastu Shastra, Nitish Kumar has guided thousands of individuals toward clarity, prosperity, and inner peace. Trained under renowned Jyotish scholars from Varanasi, he brings authentic traditional wisdom combined with a compassionate modern approach. thousands of individuals toward clarity, prosperity, and inner peace. Trained under renowned Jyotish scholars from Varanasi, he brings authentic traditional wisdom combined with a compassionate modern approach.
           </p>
           <p className="text-foreground/50 leading-relaxed">
             Every consultation is a sacred conversation with the cosmos — revealing the hidden patterns of your destiny and empowering you to make aligned decisions in love, career, health, and spiritual growth.
