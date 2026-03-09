@@ -2,7 +2,7 @@ const stats = [
   { value: "15+", label: "Years Experience" },
   { value: "10,000+", label: "Consultations" },
   { value: "98%", label: "Client Satisfaction" },
-  { value: "50+", label: "Countries Served" },
+  { value: "5", label: "Countries Served" },
 ];
 
 const AboutSection = () => {
