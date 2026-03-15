@@ -1,18 +1,18 @@
 import { useState } from "react";
 
 const zodiacSigns = [
-  { sign: "Aries", symbol: "♈", element: "Fire" },
-  { sign: "Taurus", symbol: "♉", element: "Earth" },
-  { sign: "Gemini", symbol: "♊", element: "Air" },
-  { sign: "Cancer", symbol: "♋", element: "Water" },
-  { sign: "Leo", symbol: "♌", element: "Fire" },
-  { sign: "Virgo", symbol: "♍", element: "Earth" },
-  { sign: "Libra", symbol: "♎", element: "Air" },
-  { sign: "Scorpio", symbol: "♏", element: "Water" },
-  { sign: "Sagittarius", symbol: "♐", element: "Fire" },
-  { sign: "Capricorn", symbol: "♑", element: "Earth" },
-  { sign: "Aquarius", symbol: "♒", element: "Air" },
-  { sign: "Pisces", symbol: "♓", element: "Water" },
+  { sign: "Aries", symbol: "♈", element: "Fire", deity: "Lord Hanuman", deityDesc: "Worship Lord Hanuman for courage, strength, and protection. Chant Hanuman Chalisa on Tuesdays." },
+  { sign: "Taurus", symbol: "♉", element: "Earth", deity: "Goddess Lakshmi", deityDesc: "Worship Goddess Lakshmi for prosperity and stability. Offer white flowers on Fridays." },
+  { sign: "Gemini", symbol: "♊", element: "Air", deity: "Lord Vishnu", deityDesc: "Worship Lord Vishnu for wisdom and communication. Chant Vishnu Sahasranama on Wednesdays." },
+  { sign: "Cancer", symbol: "♋", element: "Water", deity: "Goddess Durga", deityDesc: "Worship Goddess Durga for emotional strength and family protection. Offer jasmine on Mondays." },
+  { sign: "Leo", symbol: "♌", element: "Fire", deity: "Lord Surya (Sun God)", deityDesc: "Worship Lord Surya for vitality and leadership. Offer water to the Sun every morning." },
+  { sign: "Virgo", symbol: "♍", element: "Earth", deity: "Lord Ganesha", deityDesc: "Worship Lord Ganesha for intellect and obstacle removal. Offer durva grass on Wednesdays." },
+  { sign: "Libra", symbol: "♎", element: "Air", deity: "Goddess Saraswati", deityDesc: "Worship Goddess Saraswati for balance, art, and harmony. Offer white lotus on Fridays." },
+  { sign: "Scorpio", symbol: "♏", element: "Water", deity: "Lord Shiva", deityDesc: "Worship Lord Shiva for transformation and inner power. Offer Bilva leaves on Mondays." },
+  { sign: "Sagittarius", symbol: "♐", element: "Fire", deity: "Lord Brihaspati (Jupiter)", deityDesc: "Worship Lord Brihaspati for knowledge and fortune. Wear yellow and fast on Thursdays." },
+  { sign: "Capricorn", symbol: "♑", element: "Earth", deity: "Lord Shani (Saturn)", deityDesc: "Worship Lord Shani for discipline and karma balance. Light a sesame oil lamp on Saturdays." },
+  { sign: "Aquarius", symbol: "♒", element: "Air", deity: "Lord Shani & Rahu", deityDesc: "Worship Lord Shani and pray to Rahu for innovation and spiritual growth. Donate on Saturdays." },
+  { sign: "Pisces", symbol: "♓", element: "Water", deity: "Lord Vishnu (Matsya Avatar)", deityDesc: "Worship Lord Vishnu's Matsya Avatar for spiritual awakening. Chant Om Namo Narayanaya daily." },
 ];
 
 const horoscopes = [
@@ -69,7 +69,14 @@ const DailyHoroscope = () => {
           <div className="text-6xl mb-4">{zodiacSigns[activeSign].symbol}</div>
           <h3 className="font-heading text-2xl text-primary gold-glow mb-1">{zodiacSigns[activeSign].sign}</h3>
           <p className="text-foreground/40 text-sm mb-6">{zodiacSigns[activeSign].element} Sign</p>
-          <p className="text-foreground/70 leading-relaxed italic">{getHoroscope(activeSign)}</p>
+          <p className="text-foreground/70 leading-relaxed italic mb-8">{getHoroscope(activeSign)}</p>
+
+          {/* Deity Worship */}
+          <div className="border-t border-primary/20 pt-6">
+            <p className="text-primary/60 font-heading tracking-[0.2em] text-xs uppercase mb-2">🙏 Recommended Deity</p>
+            <h4 className="font-heading text-lg text-primary gold-glow mb-2">{zodiacSigns[activeSign].deity}</h4>
+            <p className="text-foreground/60 text-sm leading-relaxed">{zodiacSigns[activeSign].deityDesc}</p>
+          </div>
         </div>
       </div>
     </section>
