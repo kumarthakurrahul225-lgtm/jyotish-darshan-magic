@@ -36,11 +36,12 @@ const KundaliTool = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!form.name || !form.dob) return;
+    if (!form.name || !form.day || !form.month || !form.year) return;
     setLoading(true);
     setResult(null);
+    const dob = `${form.year}-${form.month}-${form.day}`;
     setTimeout(() => {
-      const hash = form.dob.split("").reduce((a, c) => a + c.charCodeAt(0), 0);
+      const hash = dob.split("").reduce((a, c) => a + c.charCodeAt(0), 0);
       setResult({
         sun: sunSigns[hash % 12],
         moon: moonSigns[hash % 12],
@@ -49,6 +50,8 @@ const KundaliTool = () => {
       setLoading(false);
     }, 3000);
   };
+
+  const selectClass = "w-full bg-secondary/50 border border-primary/20 rounded-lg px-4 py-3 text-foreground focus:outline-none focus:border-primary/50 font-body appearance-none";
 
   return (
     <section className="py-20 relative z-10">
@@ -62,7 +65,22 @@ const KundaliTool = () => {
         <div className="max-w-lg mx-auto glass-card rounded-xl p-8">
           <form onSubmit={handleSubmit} className="space-y-4">
             <input type="text" placeholder="Your Name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full bg-secondary/50 border border-primary/20 rounded-lg px-4 py-3 text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-primary/50 font-body" required />
-            <input type="date" value={form.dob} onChange={(e) => setForm({ ...form, dob: e.target.value })} className="w-full bg-secondary/50 border border-primary/20 rounded-lg px-4 py-3 text-foreground focus:outline-none focus:border-primary/50 font-body" required />
+            
+            <div className="grid grid-cols-3 gap-2">
+              <select value={form.day} onChange={(e) => setForm({ ...form, day: e.target.value })} className={selectClass} required>
+                <option value="" disabled>Day</option>
+                {days.map((d) => <option key={d} value={d}>{d}</option>)}
+              </select>
+              <select value={form.month} onChange={(e) => setForm({ ...form, month: e.target.value })} className={selectClass} required>
+                <option value="" disabled>Month</option>
+                {months.map((m, i) => <option key={m} value={i + 1}>{m.slice(0, 3)}</option>)}
+              </select>
+              <select value={form.year} onChange={(e) => setForm({ ...form, year: e.target.value })} className={selectClass} required>
+                <option value="" disabled>Year</option>
+                {years.map((y) => <option key={y} value={y}>{y}</option>)}
+              </select>
+            </div>
+
             <input type="time" value={form.time} onChange={(e) => setForm({ ...form, time: e.target.value })} className="w-full bg-secondary/50 border border-primary/20 rounded-lg px-4 py-3 text-foreground focus:outline-none focus:border-primary/50 font-body" />
             <input type="text" placeholder="City of Birth" value={form.city} onChange={(e) => setForm({ ...form, city: e.target.value })} className="w-full bg-secondary/50 border border-primary/20 rounded-lg px-4 py-3 text-foreground placeholder:text-foreground/30 focus:outline-none focus:border-primary/50 font-body" />
             <Button variant="gold" className="w-full" type="submit" disabled={loading}>
