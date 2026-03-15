@@ -69,7 +69,14 @@ const DailyHoroscope = () => {
           <div className="text-6xl mb-4">{zodiacSigns[activeSign].symbol}</div>
           <h3 className="font-heading text-2xl text-primary gold-glow mb-1">{zodiacSigns[activeSign].sign}</h3>
           <p className="text-foreground/40 text-sm mb-6">{zodiacSigns[activeSign].element} Sign</p>
-          <p className="text-foreground/70 leading-relaxed italic">{getHoroscope(activeSign)}</p>
+          <p className="text-foreground/70 leading-relaxed italic mb-8">{getHoroscope(activeSign)}</p>
+
+          {/* Deity Worship */}
+          <div className="border-t border-primary/20 pt-6">
+            <p className="text-primary/60 font-heading tracking-[0.2em] text-xs uppercase mb-2">🙏 Recommended Deity</p>
+            <h4 className="font-heading text-lg text-primary gold-glow mb-2">{zodiacSigns[activeSign].deity}</h4>
+            <p className="text-foreground/60 text-sm leading-relaxed">{zodiacSigns[activeSign].deityDesc}</p>
+          </div>
         </div>
       </div>
     </section>
