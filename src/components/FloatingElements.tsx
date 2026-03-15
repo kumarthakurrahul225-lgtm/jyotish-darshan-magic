@@ -35,7 +35,7 @@ const FloatingElements = () => {
 
       {/* WhatsApp floating */}
       <a
-        href="https://wa.me/917493010189"
+        href="https://wa.me/917493010189?text=Hello%20Guruji%2C%20I%20want%20astrology%20consultation."
         target="_blank"
         rel="noopener"
         className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full gold-gradient-bg flex items-center justify-center text-2xl shadow-lg shadow-primary/30 pulse-gold hover:scale-110 transition-transform"
