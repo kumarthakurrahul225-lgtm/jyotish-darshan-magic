@@ -11,7 +11,6 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import LoginModal from "@/components/LoginModal";
-import FloatingElements from "@/components/FloatingElements";
 
 const Index = () => {
   const [loginOpen, setLoginOpen] = useState(false);
@@ -30,7 +29,6 @@ const Index = () => {
       <FAQSection />
       <ContactSection />
       <LoginModal open={loginOpen} onClose={() => setLoginOpen(false)} />
-      <FloatingElements />
     </div>
   );
 };
