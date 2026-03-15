@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 
 const predictions = [
@@ -14,10 +14,25 @@ const predictions = [
 const sunSigns = ["Aries ♈", "Taurus ♉", "Gemini ♊", "Cancer ♋", "Leo ♌", "Virgo ♍", "Libra ♎", "Scorpio ♏", "Sagittarius ♐", "Capricorn ♑", "Aquarius ♒", "Pisces ♓"];
 const moonSigns = ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni"];
 
+const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
 const KundaliTool = () => {
-  const [form, setForm] = useState({ name: "", dob: "", time: "", city: "" });
+  const [form, setForm] = useState({ name: "", day: "", month: "", year: "", time: "", city: "" });
   const [result, setResult] = useState<null | { sun: string; moon: string; prediction: string }>(null);
   const [loading, setLoading] = useState(false);
+
+  const years = useMemo(() => {
+    const arr: number[] = [];
+    for (let y = new Date().getFullYear(); y >= 1940; y--) arr.push(y);
+    return arr;
+  }, []);
+
+  const days = useMemo(() => {
+    const m = parseInt(form.month);
+    const y = parseInt(form.year) || 2000;
+    const max = m ? new Date(y, m, 0).getDate() : 31;
+    return Array.from({ length: max }, (_, i) => i + 1);
+  }, [form.month, form.year]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
